@@ -115,7 +115,7 @@
 }
 
 #check:checked ~ .sidebar_menu {
-    left: 0px;
+    left: -300px;
 }
 
 #check:checked ~ .btn_one i {
